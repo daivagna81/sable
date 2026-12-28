@@ -1,4 +1,5 @@
 import { JournalArticle } from '../types';
+import { assetUrl } from '../utils/assetUrl';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
@@ -13,7 +14,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     authorRole: 'Head Roaster & Sensory Director',
     publishedDate: '14 November 2026',
     readTime: '6 min read',
-    coverImage: '/images/journal-extraction.jpg',
+    coverImage: assetUrl('images/journal-extraction.jpg'),
     coverAlt: 'Macro study of freshly bloomed coffee grounds and caramel crema bubbles inside a smoked-glass conical dripper',
     featured: true,
     pullQuote:
@@ -63,7 +64,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     authorRole: 'Quality & Water Architecture Lead',
     publishedDate: '29 October 2026',
     readTime: '5 min read',
-    coverImage: '/images/journal-water.jpg',
+    coverImage: assetUrl('images/journal-water.jpg'),
     coverAlt: 'Matte obsidian stoneware pitcher pouring a crystalline arc of water into a smoked-glass tasting vessel',
     pullQuote:
       'Identical beans roasted to the exact second can taste vibrant and floral in soft mountain water, or hollow and chalky in heavy municipal hardness.',
@@ -105,7 +106,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     authorRole: 'Green Coffee Buyer & Co-Founder',
     publishedDate: '08 October 2026',
     readTime: '7 min read',
-    coverImage: '/images/journal-monsoon.jpg',
+    coverImage: assetUrl('images/journal-monsoon.jpg'),
     coverAlt: 'Close-up portrait of a coffee grower gently cradling freshly picked deep burgundy ripe coffee cherries in dawn light',
     pullQuote:
       'Under two tiers of native forest shade, cherry maturation stretches weeks longer—trading loud acidity for serene structural sweetness.',
@@ -148,7 +149,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     authorRole: 'Head Roaster & Sensory Director',
     publishedDate: '19 September 2026',
     readTime: '4 min read',
-    coverImage: '/images/story-roastery.jpg',
+    coverImage: assetUrl('images/story-roastery.jpg'),
     coverAlt: 'Freshly roasted specialty coffee beans cooling in a dark cast-iron tray with subtle wisps of roast smoke',
     pullQuote:
       'Patience begins in the roastery before the canister is ever unsealed at home.',

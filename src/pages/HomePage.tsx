@@ -8,6 +8,7 @@ import { EditorialProductTile } from '../components/EditorialProductTile';
 import { CoffeeDiscovery } from '../components/CoffeeDiscovery';
 import { LiveCoffeeHeroCanvas } from '../components/LiveCoffeeHeroCanvas';
 import { Reveal } from '../components/Reveal';
+import { assetUrl } from '../utils/assetUrl';
 
 export const HomePage: React.FC = () => {
   const heroRef = useRef<HTMLElement>(null);
@@ -245,7 +246,7 @@ export const HomePage: React.FC = () => {
           <Reveal className="lg:col-span-6">
             <div className="sable-media-frame aspect-[4/5] w-full">
               <img
-                src="/images/story-roastery.jpg"
+                src={assetUrl('images/story-roastery.jpg')}
                 alt="Freshly roasted specialty coffee beans cooling inside SABLE cast-iron drum roaster"
                 loading="lazy"
                 className="h-full w-full object-cover"

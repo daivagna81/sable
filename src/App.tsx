@@ -65,7 +65,7 @@ const AnimatedRoutes: React.FC = () => {
 export function App() {
   return (
     <StoreProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <ScrollToTop />
         <div className="relative flex min-h-screen flex-col bg-[#171513] text-[#E8DFD1]">
           {/* Subtle analog film texture layer */}

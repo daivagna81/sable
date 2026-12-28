@@ -1,4 +1,5 @@
 import { GrindOption, Product } from '../types';
+import { assetUrl } from '../utils/assetUrl';
 
 export const GROUND_GRIND_OPTIONS: GrindOption[] = [
   'Espresso (Fine)',
@@ -40,10 +41,10 @@ export const PRODUCTS: Product[] = [
       'Cultivated beneath dense silver oak canopies on the upper slopes of Chikmagalur, Nocturne Reserve is roasted slowly past the edge of second crack to preserve density without bitterness. The cup opens with bittersweet 70% cacao, moves into toasted Piedmont hazelnut, and settles into a long, velvety molasses finish.',
     editorialNote:
       'Developed for early-morning stillness and textured milk or stark ristretto pulls. Rested 72 hours post-roast before sealing.',
-    image: '/images/prod-nocturne.jpg',
+    image: assetUrl('images/prod-nocturne.jpg'),
     imageAlt:
       'SABLE Nocturne Reserve matte obsidian coffee canister on wet basalt stone with roasted whole beans',
-    secondaryDetailImage: '/images/story-roastery.jpg',
+    secondaryDetailImage: assetUrl('images/story-roastery.jpg'),
     sizes: [
       { id: '250g', label: '250g', weightLabel: '250 g Canister Box', priceInr: 780, servingsHint: '~14–16 cups' },
       { id: '500g', label: '500g', weightLabel: '500 g Atelier Box', priceInr: 1460, servingsHint: '~28–32 cups' },
@@ -128,10 +129,10 @@ export const PRODUCTS: Product[] = [
       'Grown above two thousand meters in southern Ethiopia, Solstice is a study in delicacy and transparency. A short, high-airflow light roast lets the floral terroir speak without interference—revealing bright Earl Grey bergamot, freshly cut white jasmine, and ripe nectarine sweetness as the cup cools.',
     editorialNote:
       'Intended strictly for filter rituals. Drink slowly as the temperature drops from 65°C to 50°C, where its stone-fruit aromatics bloom.',
-    image: '/images/prod-solstice.jpg',
+    image: assetUrl('images/prod-solstice.jpg'),
     imageAlt:
       'SABLE Solstice Washed obsidian box beside a smoked-glass pour-over carafe filled with luminous pale amber coffee',
-    secondaryDetailImage: '/images/journal-extraction.jpg',
+    secondaryDetailImage: assetUrl('images/journal-extraction.jpg'),
     sizes: [
       { id: '250g', label: '250g', weightLabel: '250 g Canister Box', priceInr: 1150, servingsHint: '~16–17 pours' },
       { id: '500g', label: '500g', weightLabel: '500 g Atelier Box', priceInr: 2180, servingsHint: '~32–34 pours' },
@@ -202,10 +203,10 @@ export const PRODUCTS: Product[] = [
       'Sourced from forested sanctuary slopes bordering the Biligirirangana wildlife corridor, Monolith Estate embodies quiet structural authority. Dried with intact mucilage under filtered mountain shade, it yields a syrupy tactile body layered with dried fig compote, smoked cedarwood, and dark caramelized sugar.',
     editorialNote:
       'Our most versatile house single origin—equally poised as a velvety espresso or a deeply resonant immersion brew.',
-    image: '/images/prod-monolith.jpg',
+    image: assetUrl('images/prod-monolith.jpg'),
     imageAlt:
       'SABLE Monolith Estate coffee box on charred walnut beside a ceramic demitasse cup of espresso with velvety crema',
-    secondaryDetailImage: '/images/story-terroir.jpg',
+    secondaryDetailImage: assetUrl('images/story-terroir.jpg'),
     sizes: [
       { id: '250g', label: '250g', weightLabel: '250 g Canister Box', priceInr: 840, servingsHint: '~14–16 cups' },
       { id: '500g', label: '500g', weightLabel: '500 g Atelier Box', priceInr: 1580, servingsHint: '~28–32 cups' },
@@ -276,10 +277,10 @@ export const PRODUCTS: Product[] = [
       'The cornerstone of our Indiranagar tasting bar. SABLE No. 01 marries a structured washed Chikmagalur base with a slow-dried Bababudangiri natural lot—each roasted separately before post-roast blending. Rich bittersweet chocolate meets roasted hazelnut and wild forest honey without ever losing poise.',
     editorialNote:
       'Calibrated for quiet reliability across domestic espresso machines, pour-overs, and traditional South Indian brass filters.',
-    image: '/images/prod-sable01.jpg',
+    image: assetUrl('images/prod-sable01.jpg'),
     imageAlt:
       'SABLE No. 01 House Blend obsidian box on dark honed basalt beside a brushed bronze espresso tamper',
-    secondaryDetailImage: '/images/story-roastery.jpg',
+    secondaryDetailImage: assetUrl('images/story-roastery.jpg'),
     sizes: [
       { id: '250g', label: '250g', weightLabel: '250 g Canister Box', priceInr: 690, servingsHint: '~15 cups' },
       { id: '500g', label: '500g', weightLabel: '500 g Atelier Box', priceInr: 1290, servingsHint: '~30 cups' },
@@ -349,10 +350,10 @@ export const PRODUCTS: Product[] = [
       'From the misty high valleys of Odisha’s Eastern Ghats, Koraput Mist celebrates India’s quietest emerging specialty terroir. Roasted to order in small 6-kilogram micro-batches by our Indiranagar roasters, it pours silky and luminous with notes of apricot nectar, wild honey, and toasted almond.',
     editorialNote:
       'Direct-trade partnership supporting 38 smallholder families across the Koraput highland belt. Numbered roastery batch seal.',
-    image: '/images/prod-koraput.jpg',
+    image: assetUrl('images/prod-koraput.jpg'),
     imageAlt:
       'Freshly roasted Koraput Mist single-origin coffee beans cooling inside SABLE cast-iron drum cooling tray',
-    secondaryDetailImage: '/images/journal-monsoon.jpg',
+    secondaryDetailImage: assetUrl('images/journal-monsoon.jpg'),
     sizes: [
       { id: '250g', label: '250g', weightLabel: '250 g Canister Box', priceInr: 740, servingsHint: '~15 cups' },
       { id: '500g', label: '500g', weightLabel: '500 g Atelier Box', priceInr: 1390, servingsHint: '~30 cups' },
@@ -422,10 +423,10 @@ export const PRODUCTS: Product[] = [
       'Decaffeinated solely through mountain water, temperature, and time—never solvents—Dusk retains the full aromatic integrity of high-elevation Cauca arabica. Crafted for unhurried late-evening pours, it unfolds in hushed notes of velvet cocoa, steeped plum, and warm almond marzipan.',
     editorialNote:
       'For hours after sunset when the ritual matters as much as the cup.',
-    image: '/images/prod-dusk.jpg',
+    image: assetUrl('images/prod-dusk.jpg'),
     imageAlt:
       'Evening macro extraction study of SABLE Dusk Decaf blooming inside a smoked-glass conical dripper',
-    secondaryDetailImage: '/images/journal-water.jpg',
+    secondaryDetailImage: assetUrl('images/journal-water.jpg'),
     sizes: [
       { id: '250g', label: '250g', weightLabel: '250 g Canister Box', priceInr: 960, servingsHint: '~15 cups' },
       { id: '500g', label: '500g', weightLabel: '500 g Atelier Box', priceInr: 1820, servingsHint: '~30 cups' },
@@ -494,10 +495,10 @@ export const PRODUCTS: Product[] = [
       'An architectural introduction to the SABLE spectrum. Three signature single-origin specimen canisters—Nocturne Reserve (Dark), Monolith Estate (Medium-Dark), and Solstice Washed (Light)—housed together with cotton-paper tasting dossiers and hand-numbered brew ratio cards.',
     editorialNote:
       'Ideal for gifting or calibrating your personal palate across three distinct elevations and roast philosophies.',
-    image: '/images/prod-tasting-flight.jpg',
+    image: assetUrl('images/prod-tasting-flight.jpg'),
     imageAlt:
       'SABLE The Ritual Trio architectural three-canister collector presentation featuring Nocturne, Solstice, and Monolith',
-    secondaryDetailImage: '/images/story-roastery.jpg',
+    secondaryDetailImage: assetUrl('images/story-roastery.jpg'),
     sizes: [
       { id: '3x100g', label: '3 × 100g', weightLabel: '300 g Collector Flight', priceInr: 1350, servingsHint: '~18–20 total cups' },
       { id: '3x200g', label: '3 × 200g', weightLabel: '600 g Reserve Flight', priceInr: 2480, servingsHint: '~36–40 total cups' },
@@ -551,10 +552,10 @@ export const PRODUCTS: Product[] = [
       'Designed exclusively for SABLE in collaboration with our Bengaluru ceramic studio. Wheel-thrown from iron-dense black stoneware clay and paired with a fluted smoked-glass 500 ml borosilicate server, the 60-degree cone holds temperature through unhurried pours while framing the amber clarity of filter coffee.',
     editorialNote:
       'Compatible with standard Size 02 conical paper filters. Every dripper carries subtle wheel marks unique to the potter’s hand.',
-    image: '/images/prod-vessel-dripper.jpg',
+    image: assetUrl('images/prod-vessel-dripper.jpg'),
     imageAlt:
       'SABLE Atelier No. 01 matte black stoneware conical dripper perched atop a ribbed smoked-glass carafe on raw basalt stone',
-    secondaryDetailImage: '/images/hero-sable.jpg',
+    secondaryDetailImage: assetUrl('images/hero-sable.jpg'),
     sizes: [
       { id: 'dripper', label: 'Dripper Only', weightLabel: 'Conical 02 Ceramic Dripper', priceInr: 2400, servingsHint: '1–2 cups' },
       { id: 'complete-set', label: 'Complete Set', weightLabel: 'Dripper + 500 ml Smoked Carafe', priceInr: 4200, servingsHint: 'Includes 40 unbleached filters' },
@@ -602,10 +603,10 @@ export const PRODUCTS: Product[] = [
       'Crafted for table-side service of filter coffee, cold brew concentrates, or remineralized palate-cleansing water. The hand-pinched spout pours cleanly without a drip, paired with a thin-walled smoked-glass tumbler flared gently to concentrate delicate floral aromatics.',
     editorialNote:
       'Used daily across our Indiranagar tasting counter for single-origin flight service.',
-    image: '/images/prod-pitcher.jpg',
+    image: assetUrl('images/prod-pitcher.jpg'),
     imageAlt:
       'SABLE unglazed matte obsidian stoneware pitcher pouring clear water into a thin-walled smoked-glass tasting tumbler on slate',
-    secondaryDetailImage: '/images/journal-water.jpg',
+    secondaryDetailImage: assetUrl('images/journal-water.jpg'),
     sizes: [
       { id: 'tumbler-pair', label: 'Glass Pair', weightLabel: '2 × Smoked Tasting Glasses (240 ml)', priceInr: 1850, servingsHint: 'Hand-blown borosilicate' },
       { id: 'pitcher-set', label: 'Pitcher + Glass', weightLabel: '350 ml Stoneware Pitcher + 1 Glass', priceInr: 3400, servingsHint: 'Atelier Service Set' },

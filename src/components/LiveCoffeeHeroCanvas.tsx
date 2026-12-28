@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { assetUrl } from '../utils/assetUrl';
 
 const VERTEX_SHADER = `
   attribute vec2 aPosition;
@@ -435,7 +436,7 @@ export const LiveCoffeeHeroCanvas: React.FC = () => {
 
     const image = new Image();
     image.crossOrigin = 'anonymous';
-    image.src = '/images/hero-sable-clean.jpg?v=3';
+    image.src = assetUrl('images/hero-sable-clean.jpg?v=3');
 
     image.onload = () => {
       if (disposed) return;
@@ -485,7 +486,7 @@ export const LiveCoffeeHeroCanvas: React.FC = () => {
     <div className="absolute inset-0 h-full w-full">
       {/* Instant fallback image visible before WebGL texture uploads (or if WebGL is disabled) */}
       <img
-        src="/images/hero-sable-clean.jpg?v=3"
+        src={assetUrl('images/hero-sable-clean.jpg?v=3')}
         alt="Slow pour from a blackened-bronze kettle into a matte black ceramic coffee cup with rising hot steam"
         className={`h-full w-full object-cover object-[72%_center] transition-opacity duration-700 sm:object-center ${
           webglReady ? 'opacity-0' : 'opacity-100'

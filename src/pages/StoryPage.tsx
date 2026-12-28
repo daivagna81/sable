@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { Reveal } from '../components/Reveal';
+import { assetUrl } from '../utils/assetUrl';
 
 export const StoryPage: React.FC = () => {
   return (
@@ -25,7 +26,7 @@ export const StoryPage: React.FC = () => {
         <Reveal delay={0.12} className="mt-16">
           <div className="sable-media-frame aspect-[16/9] w-full">
             <img
-              src="/images/story-terroir.jpg"
+              src={assetUrl('images/story-terroir.jpg')}
               alt="Misty high-altitude Western Ghats coffee estate at early dawn"
               className="h-full w-full object-cover"
             />
@@ -80,7 +81,7 @@ export const StoryPage: React.FC = () => {
           <Reveal className="lg:col-span-6">
             <div className="sable-media-frame aspect-[3/4] w-full">
               <img
-                src="/images/story-roastery.jpg"
+                src={assetUrl('images/story-roastery.jpg')}
                 alt="Freshly roasted specialty coffee beans cooling in SABLE cast-iron roaster drum tray"
                 loading="lazy"
                 className="h-full w-full object-cover"
@@ -191,7 +192,7 @@ export const StoryPage: React.FC = () => {
             <Reveal delay={0.1} className="lg:col-span-6 lg:col-start-7">
               <div className="sable-media-frame aspect-[4/3] w-full">
                 <img
-                  src="/images/journal-monsoon.jpg"
+                  src={assetUrl('images/journal-monsoon.jpg')}
                   alt="Coffee grower's hands cradling freshly harvested deep burgundy coffee cherries"
                   loading="lazy"
                   className="h-full w-full object-cover"
