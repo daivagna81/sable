@@ -1,0 +1,187 @@
+@import 'tailwindcss';
+@import '@fontsource/cormorant-garamond/300.css';
+@import '@fontsource/cormorant-garamond/400.css';
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/600.css';
+@import '@fontsource/cormorant-garamond/300-italic.css';
+@import '@fontsource/cormorant-garamond/400-italic.css';
+@import '@fontsource/dm-sans/300.css';
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/500.css';
+
+@theme {
+  --color-obsidian: #171513;
+  --color-obsidian-soft: #1d1a17;
+  --color-obsidian-elevated: #231e1a;
+  --color-espresso: #30231d;
+  --color-roasted: #75513b;
+  --color-caramel: #c0a27e;
+  --color-ivory: #e8dfd1;
+  --color-ivory-muted: #b5aa9c;
+  --color-ivory-subtle: #7f756a;
+
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --sable-obsidian: #171513;
+  --sable-espresso: #30231d;
+  --sable-roasted: #75513b;
+  --sable-caramel: #c0a27e;
+  --sable-ivory: #e8dfd1;
+  --sable-ivory-70: rgba(232, 223, 209, 0.72);
+  --sable-ivory-45: rgba(232, 223, 209, 0.48);
+  --sable-hairline: rgba(232, 223, 209, 0.11);
+  --sable-hairline-caramel: rgba(192, 162, 126, 0.28);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--sable-obsidian);
+    color: var(--sable-ivory);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--sable-obsidian);
+    color: var(--sable-ivory);
+    overflow-x: hidden;
+  }
+
+  /* Tabular numerals for crisp INR pricing alignment */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Refined dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #171513;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(192, 162, 126, 0.25);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(192, 162, 126, 0.45);
+  }
+
+  /* Accessible focus styling */
+  *:focus-visible {
+    outline: 1px solid #c0a27e;
+    outline-offset: 3px;
+  }
+}
+
+/* Art-directed typographic utilities */
+.font-editorial {
+  font-family: var(--font-serif);
+  font-feature-settings: 'liga' 1, 'kern' 1, 'dlig' 1;
+}
+
+.label-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+/* Subtle analog film grain overlay (pure SVG data URI, zero external asset) */
+.sable-grain {
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* Editorial underline link hover */
+.sable-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sable-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.45s var(--ease-editorial);
+}
+
+.sable-link:hover::after,
+.sable-link:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Slow, composed image zoom inside editorial frames */
+.sable-media-frame {
+  overflow: hidden;
+  background-color: #1c1815;
+}
+
+.sable-media-frame img {
+  transition: transform 0.9s var(--ease-editorial), filter 0.7s var(--ease-editorial);
+  will-change: transform;
+}
+
+.group:hover .sable-media-frame img,
+.sable-media-frame:hover img {
+  transform: scale(1.045);
+}
+
+/* Quiet chiaroscuro scrim for hero typography legibility (no harsh gradients) */
+.hero-vignette {
+  background: radial-gradient(
+      ellipse 78% 92% at 68% 50%,
+      rgba(23, 21, 19, 0.04) 0%,
+      rgba(23, 21, 19, 0.54) 60%,
+      rgba(23, 21, 19, 0.94) 100%
+    ),
+    linear-gradient(to top, #171513 0%, rgba(23, 21, 19, 0.16) 24%, rgba(23, 21, 19, 0.45) 100%);
+}
+
+/* Tactile restrained sheen animation for primary buttons */
+.sable-btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.sable-btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 80%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.75s var(--ease-editorial);
+  pointer-events: none;
+}
+
+.sable-btn-primary:hover::before {
+  transform: translateX(120%);
+}
